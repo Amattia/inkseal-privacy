@@ -84,7 +84,7 @@
   <main class="container">
     <span class="badge">InkSeal • com.inkseal.app</span>
     <h1>Privacy Policy / Informativa sulla Privacy</h1>
-    <p class="meta">Effective Date / Data di entrata in vigore: December 18, 2026 (rev. 3) &bull; Developer: M. Anedda Studio</p>
+    <p class="meta">Effective Date / Data di entrata in vigore: December 18, 2026 (rev. 4) &bull; Developer: M. Anedda Studio</p>
 
     <section lang="en">
       <h2>1. Overview (English)</h2>
@@ -96,11 +96,11 @@
 
       <h2>2. Data Collection &amp; Document Processing</h2>
       <ul>
-        <li><strong>No Cloud Uploads:</strong> Your PDF files, handwritten signatures, scanned photos and edits never leave your device and are never uploaded to external servers. The app does not request Internet access.</li>
-        <li><strong>Local Storage Only:</strong> Imported documents, saved signatures and exported files are stored in the app's private storage on your device and are deleted when you uninstall the app.</li>
+        <li><strong>No Cloud Uploads:</strong> Your PDF files, handwritten signatures, scanned photos and edits never leave your device and are never uploaded to external servers. InkSeal itself does not use the Internet: the only network access comes from Google ML Kit diagnostics (see section 4), which never include your documents.</li>
+        <li><strong>Local Storage Only:</strong> Imported documents, saved signatures, annotations (including drafts of unsaved edits) and exported files are stored in the app's private storage on your device and are deleted when you uninstall the app.</li>
         <li><strong>Passwords:</strong> Passwords you use to protect or open PDFs are used only for the current operation and are never stored or transmitted.</li>
         <li><strong>No Personal Accounts:</strong> InkSeal does not require registration, login, or personal profiles.</li>
-        <li><strong>No Ads or Tracking:</strong> InkSeal contains no advertising networks, behavioral tracking, or analytics SDKs.</li>
+        <li><strong>No Ads or Tracking:</strong> InkSeal contains no advertising networks, behavioral tracking, or analytics SDKs, and does not collect statistics about how you use it.</li>
         <li><strong>No Backups:</strong> App data is excluded from Android cloud backup and device-to-device transfer, so your documents and signatures stay on this device only.</li>
       </ul>
 
@@ -108,6 +108,7 @@
       <ul>
         <li><strong>Camera (<code>CAMERA</code>):</strong> Used only when you choose to scan a document or take a photo to convert into PDF. Images are processed locally.</li>
         <li><strong>Photos &amp; Media / Storage (<code>READ_MEDIA_IMAGES</code> / <code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code>):</strong> Used exclusively to let you open images and PDF files you select and to save exported documents.</li>
+        <li><strong>Network (<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>):</strong> Not used by InkSeal's own features. These permissions are added automatically by the Google ML Kit library, solely to send the limited diagnostic information described in section 4. Your documents, images, signatures and recognized text are never transmitted.</li>
       </ul>
 
       <h2>4. Text Recognition (Google ML Kit)</h2>
@@ -148,11 +149,11 @@
 
       <h2>2. Raccolta Dati ed Elaborazione Documenti</h2>
       <ul>
-        <li><strong>Nessun caricamento su cloud:</strong> i tuoi PDF, le firme autografe, le foto scansionate e le modifiche non lasciano mai il dispositivo e non vengono inviati a server esterni. L'app non richiede l'accesso a Internet.</li>
-        <li><strong>Solo archiviazione locale:</strong> documenti importati, firme salvate e file esportati sono conservati nella memoria privata dell'app e vengono eliminati alla disinstallazione.</li>
+        <li><strong>Nessun caricamento su cloud:</strong> i tuoi PDF, le firme autografe, le foto scansionate e le modifiche non lasciano mai il dispositivo e non vengono inviati a server esterni. InkSeal di per sé non usa Internet: l'unico accesso alla rete è quello delle informazioni diagnostiche di Google ML Kit (vedi sezione 4), che non includono mai i tuoi documenti.</li>
+        <li><strong>Solo archiviazione locale:</strong> documenti importati, firme salvate, annotazioni (comprese le bozze delle modifiche non salvate) e file esportati sono conservati nella memoria privata dell'app e vengono eliminati alla disinstallazione.</li>
         <li><strong>Password:</strong> le password usate per proteggere o aprire i PDF servono solo per l'operazione in corso e non vengono mai salvate né trasmesse.</li>
         <li><strong>Nessun account richiesto:</strong> l'app non richiede registrazione o login.</li>
-        <li><strong>Nessuna pubblicità o tracciamento:</strong> InkSeal non integra SDK pubblicitari, di analisi né sistemi di tracciamento.</li>
+        <li><strong>Nessuna pubblicità o tracciamento:</strong> InkSeal non integra SDK pubblicitari, di analisi né sistemi di tracciamento e non raccoglie statistiche sul modo in cui la usi.</li>
         <li><strong>Nessun backup:</strong> i dati dell'app sono esclusi dal backup su cloud di Android e dal trasferimento tra dispositivi: documenti e firme restano solo su questo dispositivo.</li>
       </ul>
 
@@ -160,6 +161,7 @@
       <ul>
         <li><strong>Fotocamera (<code>CAMERA</code>):</strong> utilizzata solo quando scegli di scansionare un documento o scattare una foto da convertire in PDF. Le immagini sono elaborate in locale.</li>
         <li><strong>Foto, file multimediali e memoria (<code>READ_MEDIA_IMAGES</code> / <code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code>):</strong> utilizzate esclusivamente per aprire le immagini e i PDF selezionati dall'utente e salvare i documenti esportati.</li>
+        <li><strong>Rete (<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>):</strong> non utilizzate dalle funzioni di InkSeal. Questi permessi sono aggiunti automaticamente dalla libreria Google ML Kit, esclusivamente per inviare le informazioni diagnostiche limitate descritte nella sezione 4. Documenti, immagini, firme e testo riconosciuto non vengono mai trasmessi.</li>
       </ul>
 
       <h2>4. Riconoscimento del testo (Google ML Kit)</h2>
