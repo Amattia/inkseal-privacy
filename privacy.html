@@ -84,7 +84,7 @@
   <main class="container">
     <span class="badge">InkSeal • com.inkseal.app</span>
     <h1>Privacy Policy / Informativa sulla Privacy</h1>
-    <p class="meta">Effective Date / Data di entrata in vigore: December 18, 2026 (rev. 5) &bull; Developer: M. Anedda Studio</p>
+    <p class="meta">Effective Date / Data di entrata in vigore: December 18, 2026 (rev. 6) &bull; Developer: M. Anedda Studio</p>
 
     <section lang="en">
       <h2>1. Overview (English)</h2>
@@ -96,10 +96,10 @@
 
       <h2>2. Data Collection &amp; Document Processing</h2>
       <ul>
-        <li><strong>No Cloud Uploads:</strong> Your PDF files, handwritten signatures, scanned photos and edits never leave your device and are never uploaded to external servers. InkSeal itself does not use the Internet: the only network access comes from Google ML Kit diagnostics (see section 4), which never include your documents.</li>
+        <li><strong>No Cloud Uploads:</strong> Your PDF files, handwritten signatures, scanned photos and edits never leave your device and are never uploaded to external servers. InkSeal goes online only to verify an InkSeal Pro purchase (see section 5); Google ML Kit may also send diagnostics (see section 4). Neither ever includes your documents.</li>
         <li><strong>Local Storage Only:</strong> Imported documents, saved signatures, annotations (including drafts of unsaved edits) and exported files are stored in the app's private storage on your device and are deleted when you uninstall the app.</li>
         <li><strong>Passwords:</strong> Passwords you use to protect or open PDFs are used only for the current operation and are never stored or transmitted.</li>
-        <li><strong>No Personal Accounts:</strong> InkSeal does not require registration, login, or personal profiles.</li>
+        <li><strong>No Personal Accounts:</strong> InkSeal does not require registration, login, or personal profiles. Purchases are handled by your Google Play account.</li>
         <li><strong>No Ads or Tracking:</strong> InkSeal contains no advertising networks, behavioral tracking, or analytics SDKs, and does not collect statistics about how you use it.</li>
         <li><strong>No Backups:</strong> App data is excluded from Android cloud backup and device-to-device transfer, so your documents and signatures stay on this device only.</li>
       </ul>
@@ -108,7 +108,8 @@
       <ul>
         <li><strong>Camera (<code>CAMERA</code>):</strong> Requested only when you choose to scan a document or take a photo to convert into PDF. Images are processed locally.</li>
         <li><strong>Photos &amp; files (no permission):</strong> InkSeal does not request access to your photo library or storage. Images and PDF files are chosen by you through the Android photo picker and document picker, and the app can read only the items you select.</li>
-        <li><strong>Network (<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>):</strong> Not used by InkSeal's own features. These permissions are added automatically by the Google ML Kit library, solely to send the limited diagnostic information described in section 4. Your documents, images, signatures and recognized text are never transmitted.</li>
+        <li><strong>Network (<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>):</strong> Used only to verify an InkSeal Pro purchase (section 5) and by Google ML Kit for the limited diagnostics described in section 4. Your documents, images, signatures and recognized text are never transmitted.</li>
+        <li><strong>Google Play billing (<code>com.android.vending.BILLING</code>):</strong> Used only to buy and restore InkSeal Pro through Google Play.</li>
       </ul>
 
       <h2>4. Text Recognition (Google ML Kit)</h2>
@@ -121,16 +122,25 @@
         <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
       </p>
 
-      <h2>5. Sharing</h2>
+      <h2>5. In-App Purchase (InkSeal Pro)</h2>
+      <ul>
+        <li><strong>Payment by Google Play:</strong> InkSeal Pro is a one-time in-app purchase processed entirely by Google Play. InkSeal never sees or stores your payment details; Google's <a href="https://policies.google.com/privacy">Privacy Policy</a> applies to the payment.</li>
+        <li><strong>Purchase verification:</strong> To confirm that a purchase is genuine and has not been refunded, the app sends the <em>purchase token</em> and product ID issued by Google Play to our verification service on <strong>Google Firebase (Cloud Functions, EU region)</strong>, which checks it with Google Play. This happens after a purchase and then periodically (about once a day while online).</li>
+        <li><strong>App integrity check:</strong> These requests are protected by <strong>Firebase App Check</strong> with the <strong>Google Play Integrity API</strong>, through which Google confirms that the request comes from the genuine InkSeal app on a genuine device. Google processes the related device and app information under its own privacy policy.</li>
+        <li><strong>What we do not do:</strong> The purchase token is not linked to your name, email or documents, is not stored in a database, and is used for no other purpose. Google Cloud may keep standard technical logs of the requests (e.g. time and outcome) for a limited period.</li>
+        <li><strong>Local record:</strong> The purchase and the result of the last verification are stored in the app's private storage on your device.</li>
+      </ul>
+
+      <h2>6. Sharing</h2>
       <p>
         When you choose to share a document, InkSeal hands the file to the app you pick through the standard Android share sheet.
         What happens next is governed by that app's privacy policy.
       </p>
 
-      <h2>6. Children</h2>
+      <h2>7. Children</h2>
       <p>InkSeal does not knowingly collect any personal data from anyone, including children under 13.</p>
 
-      <h2>7. Contact</h2>
+      <h2>8. Contact</h2>
       <p>
         For privacy questions or support, please contact the developer:<br />
         <strong>Email:</strong> <a href="mailto:m.anedda.creative@gmail.com">m.anedda.creative@gmail.com</a>
@@ -149,10 +159,10 @@
 
       <h2>2. Raccolta Dati ed Elaborazione Documenti</h2>
       <ul>
-        <li><strong>Nessun caricamento su cloud:</strong> i tuoi PDF, le firme autografe, le foto scansionate e le modifiche non lasciano mai il dispositivo e non vengono inviati a server esterni. InkSeal di per sé non usa Internet: l'unico accesso alla rete è quello delle informazioni diagnostiche di Google ML Kit (vedi sezione 4), che non includono mai i tuoi documenti.</li>
+        <li><strong>Nessun caricamento su cloud:</strong> i tuoi PDF, le firme autografe, le foto scansionate e le modifiche non lasciano mai il dispositivo e non vengono inviati a server esterni. InkSeal si collega a Internet solo per verificare l'acquisto di InkSeal Pro (vedi sezione 5); Google ML Kit può inoltre inviare informazioni diagnostiche (vedi sezione 4). In nessun caso vengono inclusi i tuoi documenti.</li>
         <li><strong>Solo archiviazione locale:</strong> documenti importati, firme salvate, annotazioni (comprese le bozze delle modifiche non salvate) e file esportati sono conservati nella memoria privata dell'app e vengono eliminati alla disinstallazione.</li>
         <li><strong>Password:</strong> le password usate per proteggere o aprire i PDF servono solo per l'operazione in corso e non vengono mai salvate né trasmesse.</li>
-        <li><strong>Nessun account richiesto:</strong> l'app non richiede registrazione o login.</li>
+        <li><strong>Nessun account richiesto:</strong> l'app non richiede registrazione o login. Gli acquisti sono gestiti dal tuo account Google Play.</li>
         <li><strong>Nessuna pubblicità o tracciamento:</strong> InkSeal non integra SDK pubblicitari, di analisi né sistemi di tracciamento e non raccoglie statistiche sul modo in cui la usi.</li>
         <li><strong>Nessun backup:</strong> i dati dell'app sono esclusi dal backup su cloud di Android e dal trasferimento tra dispositivi: documenti e firme restano solo su questo dispositivo.</li>
       </ul>
@@ -161,7 +171,8 @@
       <ul>
         <li><strong>Fotocamera (<code>CAMERA</code>):</strong> richiesta e utilizzata solo quando scegli di scansionare un documento o scattare una foto da convertire in PDF. Le immagini sono elaborate in locale.</li>
         <li><strong>Foto e file (nessuna autorizzazione):</strong> InkSeal non chiede l'accesso alla galleria né alla memoria. Immagini e PDF sono scelti da te tramite il selettore di foto e il selettore di documenti di Android, e l'app può leggere solo gli elementi che selezioni.</li>
-        <li><strong>Rete (<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>):</strong> non utilizzate dalle funzioni di InkSeal. Questi permessi sono aggiunti automaticamente dalla libreria Google ML Kit, esclusivamente per inviare le informazioni diagnostiche limitate descritte nella sezione 4. Documenti, immagini, firme e testo riconosciuto non vengono mai trasmessi.</li>
+        <li><strong>Rete (<code>INTERNET</code> / <code>ACCESS_NETWORK_STATE</code>):</strong> usate solo per verificare l'acquisto di InkSeal Pro (sezione 5) e da Google ML Kit per le informazioni diagnostiche limitate descritte nella sezione 4. Documenti, immagini, firme e testo riconosciuto non vengono mai trasmessi.</li>
+        <li><strong>Fatturazione Google Play (<code>com.android.vending.BILLING</code>):</strong> usata solo per acquistare e ripristinare InkSeal Pro tramite Google Play.</li>
       </ul>
 
       <h2>4. Riconoscimento del testo (Google ML Kit)</h2>
@@ -174,16 +185,25 @@
         e l'<a href="https://policies.google.com/privacy">Informativa privacy di Google</a>.
       </p>
 
-      <h2>5. Condivisione</h2>
+      <h2>5. Acquisto in-app (InkSeal Pro)</h2>
+      <ul>
+        <li><strong>Pagamento tramite Google Play:</strong> InkSeal Pro è un acquisto in-app una tantum gestito interamente da Google Play. InkSeal non vede né conserva i tuoi dati di pagamento; al pagamento si applica l'<a href="https://policies.google.com/privacy">Informativa privacy di Google</a>.</li>
+        <li><strong>Verifica dell'acquisto:</strong> per confermare che l'acquisto sia autentico e non rimborsato, l'app invia il <em>token di acquisto</em> e l'ID prodotto rilasciati da Google Play al nostro servizio di verifica su <strong>Google Firebase (Cloud Functions, regione UE)</strong>, che lo controlla con Google Play. Avviene dopo l'acquisto e poi periodicamente (circa una volta al giorno quando sei online).</li>
+        <li><strong>Controllo di integrità dell'app:</strong> queste richieste sono protette da <strong>Firebase App Check</strong> con la <strong>Google Play Integrity API</strong>, tramite cui Google conferma che la richiesta proviene dall'app InkSeal originale su un dispositivo autentico. Google tratta le relative informazioni su dispositivo e app secondo la propria informativa privacy.</li>
+        <li><strong>Cosa non facciamo:</strong> il token di acquisto non è collegato al tuo nome, alla tua email né ai tuoi documenti, non viene salvato in alcun database e non è usato per altri scopi. Google Cloud può conservare per un periodo limitato i normali log tecnici delle richieste (es. orario ed esito).</li>
+        <li><strong>Registro locale:</strong> l'acquisto e l'esito dell'ultima verifica sono salvati nella memoria privata dell'app sul tuo dispositivo.</li>
+      </ul>
+
+      <h2>6. Condivisione</h2>
       <p>
         Quando scegli di condividere un documento, InkSeal passa il file all'app selezionata tramite il menu di condivisione standard di Android.
         Il trattamento successivo è regolato dall'informativa privacy di quell'app.
       </p>
 
-      <h2>6. Minori</h2>
+      <h2>7. Minori</h2>
       <p>InkSeal non raccoglie consapevolmente dati personali di nessuno, inclusi i minori di 13 anni.</p>
 
-      <h2>7. Contatti</h2>
+      <h2>8. Contatti</h2>
       <p>
         Per domande o supporto sulla privacy, contatta lo sviluppatore:<br />
         <strong>Email:</strong> <a href="mailto:m.anedda.creative@gmail.com">m.anedda.creative@gmail.com</a>
